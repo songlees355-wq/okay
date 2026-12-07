@@ -1048,8 +1048,9 @@ TVB星河,http://php.jdshipin.com/TVOD/iptv.php?id=tvbxh
 TVB星河,http://aktv.top/AKTV/live/aktv2/tvb/AKTV.m3u8
 TVB星河,http://o11.163189.xyz/stream/live/tvbxh/
 TVB星河,https://o11.163189.xyz/stream/live/tvbxh/
-TVB星河,https://o11.163189.xyz/stream/live/tvbxh/#https://cdn10.163189.xyz/stream/163189/xinghe/
-翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
+
+翡翠台,http://211.97.63.3:3443/hls/541/index.m3u8
+明珠台,http://173.208.234.146/live/pearl.m3u8
 TVBS,https://t.freetv.fun/live/tvbs.m3u8
 TVBS,http://4gtv.cnlive.club/channel/58f128b2/index.m3u8?q=1782639885837
 TVBS,https://ed6e-f4b7-af48-6d55.kylintv.tv/live/tvbshd_iphone.m3u8
