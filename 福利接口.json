@@ -3,10 +3,10 @@
   "wallpaper": "",
   "sites": [
     {
-      "key": "量子",
-      "name": "🔥量子🔥",
+      "key": "电影天堂",
+      "name": "电影天堂",
       "type": 0,
-      "api": "https://cj.lziapi.com/api.php/provide/vod/from/liangzi/at/xml/",
+      "api": "https://api.dyttcj.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -263,15 +263,6 @@
       "name": "新浪",
       "type": 1,
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/josn",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "电影天堂",
-      "name": "电影天堂",
-      "type": 0,
-      "api": "https://api.dyttcj.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
